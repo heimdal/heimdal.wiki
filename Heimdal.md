@@ -1,0 +1,1 @@
+Heimdal is an implementation of the Kerberos 5 network authentication protocol.
