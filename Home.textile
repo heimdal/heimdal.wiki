@@ -7,3 +7,5 @@ Heimdal is a free implementation of Kerberos 5. The goals are to:
 * Have support for Kerberos V5 over GSS-API (RFC1964) 
 * Include the most important and useful application programs (rsh, telnet, popper, etc.) 
 * Include enough backwards compatibility with Kerberos V4 
+
+[[Bug reports, Project Status, Mailing list]]
