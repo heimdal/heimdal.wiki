@@ -9,3 +9,16 @@ Heimdal is a free implementation of Kerberos 5. The goals are to:
 * Include enough backwards compatibility with Kerberos V4 
 
 [[Bug reports, Project Status, Mailing list]]
+
+Heimdal documentation
+
+[[Info documentation (manual)|http://www.h5l.org/manual/HEAD/info/heimdal/]]
+
+Heimdal API documentation
+* [[GSS-API|http://www.h5l.org/manual/HEAD/gssapi/]] - GSS-API interface
+* [[krb5|http://www.h5l.org/manual/HEAD/krb5/]] - Kerberos 5 API
+* [[ntlm|http://www.h5l.org/manual/HEAD/ntlm/]] - NTLMv1 and v2 API
+* [[wind|http://www.h5l.org/manual/HEAD/wind/]] - stringprep library with unicode functions
+* [[hx509|http://www.h5l.org/manual/HEAD/hx509/]] - X.509 library
+* [[hcrypto|http://www.h5l.org/manual/HEAD/hcrypto/]] - Crypto library, API comptible with OpenSSL's libcrypto (enough for Heimdal to link with either)
+
