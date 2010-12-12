@@ -8,7 +8,7 @@ Suggestions, comments and other non bug reports are also welcome.
 
 **Mailing list**
 
-There are two mailing lists with talk about Heimdal. heimdal-announce@sics.se is a low-volume announcement list, while heimdal-discuss@sics.se is for general discussion. Send a message to majordomo@sics.se to subscribe. 
+There are two mailing lists with talk about Heimdal. heimdal-announce@sics.se is a low-volume announcement list, while heimdal-discuss@sics.se is for general discussion. Send a message to majordomo@sics.se to subscribe or use the web interface for [[heimdal-announce|https://list.sics.se/sympa/info/heimdal-announce]] and [[heimdal-discuss|https://list.sics.se/sympa/info/heimdal-discuss]].
 
 **Status**
 
