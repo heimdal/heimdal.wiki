@@ -1,6 +1,16 @@
 Welcome to the Heimdal wiki!
 
-Heimdal is a free implementation of Kerberos 5. The goals are to: 
+*What is Heimdal/Kerberos?*
+
+Heimdal is a free implementation of the [[Kerberos V|http://www.ietf.org/rfc/rfc1510.txt]] network authentication protocol, which is a system for authenticating users and services on a network. 
+
+It is built upon the assumption that the network is “unsafe”. For example, data sent over the network can be eavesdropped and altered, and addresses can also be faked. Therefore they cannot be used for authentication purposes. Kerberos is a trusted third-party service. That means that there is a third party (the kerberos server) that is trusted by all the entities on the network (users and services, usually called principals). All principals share a secret password (or key) with the kerberos server and this enables principals to verify that the messages from the kerberos server are authentic. Thus trusting the kerberos server, users and services can authenticate each other. 
+
+The name Kerberos comes from Κέρϐερος in Greek or Cerberus in Latin, it describes the fierce three-headed dog with the tail of a dragon, and the heads of multiple snakes along his back who stands vigilantly in place to prevent the passage of unauthorized persons. -Apollodorus II. v. xi-xii.
+
+
+ The goals of Heimdal are to: 
+
 * Have an implementation that can be freely used by anyone 
 * Be protocol compatible with existing implementations and, if not in conflict, with RFC 4120 (and any future updated RFC). RFC 4120 replaced RFC 1510. 
 * Be reasonably compatible with the M.I.T Kerberos V5 API 
@@ -8,13 +18,23 @@ Heimdal is a free implementation of Kerberos 5. The goals are to:
 * Include the most important and useful application programs (rsh, telnet, popper, etc.) 
 * Include enough backwards compatibility with Kerberos V4 
 
-[[Bug reports, Project Status, Mailing list]]
+[[Bug reports, Project Status, and Mailing list]]
 
-Heimdal documentation
+*Heimdal documentation*
 
-[[Info documentation (manual)|http://www.h5l.org/manual/HEAD/info/heimdal/]]
+* [[Info documentation (manual)|http://www.h5l.org/manual/HEAD/info/heimdal/]]
+* [[Building and Installing]]
+* [[Setting up a realm]]
+* [[Applications]]
+* [[Things in search for a better place]]
+* [[Kerberos 4 issues]]
+* [[Windows compatibility]]
+* [[Programming with Kerberos]]
+* [[Migration]]
+* [[Acknowledgments]]
+* [[Copyrights and Licenses]]
 
-Heimdal API documentation
+*Heimdal API documentation*
 * [[GSS-API|http://www.h5l.org/manual/HEAD/gssapi/]] - GSS-API interface
 * [[krb5|http://www.h5l.org/manual/HEAD/krb5/]] - Kerberos 5 API
 * [[ntlm|http://www.h5l.org/manual/HEAD/ntlm/]] - NTLMv1 and v2 API
