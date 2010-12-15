@@ -4,7 +4,7 @@ Heimdal uses GNU Autoconf to configure for specific hosts, and GNU Automake to m
 
 `$ ./configure`
 
-`$ make	  `
+`$ make `
 	
 
 If you want to build the distribution in a different directory from the source directory, you will need a make that implements VPATH correctly, such as GNU make.
@@ -27,31 +27,30 @@ The default location for installation is usr/heimdal, but this can be changed by
 `$ ./configure --prefix=/some/other/place`
 	
 
-If you need to change the default behaviour, configure understands the following options:
+If you need to change the default behavior, configure understands the following options:
 
 * --without-berkeley-db
+DB is preferred before NDBM, but if you for some reason want to use NDBM instead, you can use this option.
 
-      DB is preferred before NDBM, but if you for some reason want to use NDBM instead, you can use this option.
 * --disable-otp
-
  By default some of the application programs will build with support for one-time passwords (OTP). Use this option to disable that support.
+
 * --with-readline=dir
-
 Gives the path for the GNU Readline library, which will be used in some programs. If no readline library is found, the (simpler) editline library will be used instead.
+
 * --with-hesiod=dir
+Enables hesiod support in push.
 
-      Enables hesiod support in push.
 * --without-ipv6
+Disable the IPv6 support.
 
-      Disable the IPv6 support.
 * --with-openldap
+Compile Heimdal with support for storing the database in LDAP. Requires [[OpenLDAP|http://openldap.org]]
 
-      Compile Heimdal with support for storing the database in LDAP. Requires [[OpenLDAP|http://openldap.org]]
 * --enable-bigendian or --enable-littleendian
-
 Normally, the build process will figure out by itself if the machine is big or little endian. It might fail in some cases when cross-compiling. If it does fail to figure it out, use the relevant of these two options.
-* --disable-mmap
 
+* --disable-mmap
 Do not use the mmap system call. Normally, configure detects if there is a working mmap and it is only used if there is one. Only try this option if it fails to work anyhow.
 
 **Cross compiling Heimdal NetBSD/evbarm on NetBSD/i386**
@@ -79,9 +78,9 @@ We assume you are running as root on a i386 installation for simplicity.
 
 * Build cross compiler:
 
-     `$ mkdir /usr/obj
-      $ cd /usr/src
-      $ ./build.sh -m evbarm tools`
+`$ mkdir /usr/obj
+$ cd /usr/src
+$ ./build.sh -m evbarm tools`
       	  
 
 * Add tools to PATH
