@@ -30,27 +30,35 @@ The default location for installation is usr/heimdal, but this can be changed by
 If you need to change the default behavior, configure understands the following options:
 
 * --without-berkeley-db
+
 DB is preferred before NDBM, but if you for some reason want to use NDBM instead, you can use this option.
 
 * --disable-otp
+
  By default some of the application programs will build with support for one-time passwords (OTP). Use this option to disable that support.
 
 * --with-readline=dir
+
 Gives the path for the GNU Readline library, which will be used in some programs. If no readline library is found, the (simpler) editline library will be used instead.
 
 * --with-hesiod=dir
+
 Enables hesiod support in push.
 
 * --without-ipv6
+
 Disable the IPv6 support.
 
 * --with-openldap
+
 Compile Heimdal with support for storing the database in LDAP. Requires [[OpenLDAP|http://openldap.org]]
 
 * --enable-bigendian or --enable-littleendian
+
 Normally, the build process will figure out by itself if the machine is big or little endian. It might fail in some cases when cross-compiling. If it does fail to figure it out, use the relevant of these two options.
 
 * --disable-mmap
+
 Do not use the mmap system call. Normally, configure detects if there is a working mmap and it is only used if there is one. Only try this option if it fails to work anyhow.
 
 **Cross compiling Heimdal NetBSD/evbarm on NetBSD/i386**
