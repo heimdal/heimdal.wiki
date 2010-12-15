@@ -69,26 +69,26 @@ We assume you are running as root on a i386 installation for simplicity.
 
 * Download NetBSD evbarm packages for base.tgz and comp.tgz and unpack them:
 
-      `$ mkdir /root/evbarm
+      $ mkdir /root/evbarm
       $ for a in base comp ; do \ 
           ftp http://ftp.netbsd.org/pub/NetBSD/NetBSD-5.0.1/evbarm/binary/sets/$a.tgz; \
           $ tar zxCf /root/evbarm $a.tgz ; \
-        done`
+        done
       	  
 
 * Download NetBSD compiler source packages: src.tgz, gnusrc.tgz, sharesrc.tgz, syssrc.tgz
 
-      `$ for a in src gnusrc sharesrc syssrc ; do \ 
+      $ for a in src gnusrc sharesrc syssrc ; do \ 
           ftp http://ftp.netbsd.org/pub/NetBSD/NetBSD-5.0.1/source/sets/$a.tgz; \
           tar xvCf / $a.tgz; \
-        done`
+        done
       	  
 
 * Build cross compiler:
 
-     $ mkdir /usr/obj
-     $ cd /usr/src
-     $ ./build.sh -m evbarm tools
+      $ mkdir /usr/obj      
+      $ cd /usr/src
+      $ ./build.sh -m evbarm tools
       	  
 
 * Add tools to PATH
@@ -117,9 +117,9 @@ We assume you are running as root on a i386 installation for simplicity.
 
 * Cross compile Heimdal and install.
 
-      The -XCClinker and perl snipet is to convince libtool to cross compile propperly.
+The -XCClinker and perl snipet is to convince libtool to cross compile properly.
 
-    ` $ mkdir evbarm
+      $ mkdir evbarm
       $ cd evbarm
       $ ../configure --disable-shared --prefix=/usr/heimdal --host=arm--netbsdelf \
           --with-cross-tools=/usr/heimdal/libexec/heimdal
