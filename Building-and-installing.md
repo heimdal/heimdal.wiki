@@ -86,40 +86,40 @@ We assume you are running as root on a i386 installation for simplicity.
 
 * Build cross compiler:
 
-`$ mkdir /usr/obj
-$ cd /usr/src
-$ ./build.sh -m evbarm tools`
+     $ mkdir /usr/obj
+     $ cd /usr/src
+     $ ./build.sh -m evbarm tools
       	  
 
 * Add tools to PATH
 
-     ` $ PATH=/usr/src/tooldir.NetBSD-5.0.1-i386/bin:$PATH`
+      $ PATH=/usr/src/tooldir.NetBSD-5.0.1-i386/bin:$PATH`
       	  
 
 * Get Heimdal source
 
-     ` $ cd
+      $ cd
       $ git clone git://svn.h5l.org/heimdal.git
       $ cd heimdal
-      $ autoreconf -f -i`
+      $ autoreconf -f -i
       	  
 
 * Build native Heimdal, builds needed tools
 
-     ` $ mkdir native
+      $ mkdir native
       $ cd native
       $ ../configure --prefix=/usr/heimdal
       $ make
       $ make install
       $ cd ..
-      $ cp /usr/heimdal/bin/compile_et /usr/heimdal/libexec/heimdal/`
+      $ cp /usr/heimdal/bin/compile_et /usr/heimdal/libexec/heimdal/
       	  
 
 * Cross compile Heimdal and install.
 
       The -XCClinker and perl snipet is to convince libtool to cross compile propperly.
 
-     ` $ mkdir evbarm
+    ` $ mkdir evbarm
       $ cd evbarm
       $ ../configure --disable-shared --prefix=/usr/heimdal --host=arm--netbsdelf \
           --with-cross-tools=/usr/heimdal/libexec/heimdal
@@ -128,6 +128,6 @@ $ ./build.sh -m evbarm tools`
       $ perl -pi -e 's@(^sys_lib_search_path .*)"$\1 /root/evbarm/usr/lib"' libtool
       $ make
       $ make install DESTDIR=/root/evbarm
-      $ file /root/evbarm/usr/heimdal/bin/kinit`
+      $ file /root/evbarm/usr/heimdal/bin/kinit
       	  
 {{Image from h5l}}
