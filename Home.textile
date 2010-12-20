@@ -25,7 +25,7 @@ The code is currently at release [[1.4|http://www.h5l.org/releases.html?show=1.4
 
 **Heimdal git repository**
 
-To pull down the Heimdal git repository use the following commands. To read more about git, read the Git Community book. 
+To pull down the Heimdal git repository use the following commands. To read more about git, read the [[Git Community book|http://book.git-scm.com/]]. 
 
 @git clone git://svn.h5l.org/heimdal.git@
 
