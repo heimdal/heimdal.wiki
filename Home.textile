@@ -31,9 +31,9 @@ To pull down the Heimdal git repository use the following commands. To read more
 
 **Heimdal master (development branch)**
 
-	@git clone git://svn.h5l.org/heimdal.git
-	cd heimdal	
-	autoreconf -f -i@
+	@git clone git://svn.h5l.org/heimdal.git@
+	@cd heimdal@	
+	@autoreconf -f -i@
 
 **Heimdal 1.2 release branch**
 
