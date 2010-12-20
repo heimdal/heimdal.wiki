@@ -1,0 +1,77 @@
+h2. **Bug reports**
+
+If you find bugs in this software, make sure it is a genuine bug and not just a part of the code that isn't implemented.
+
+Bug reports are tracked in [[Heimdal's JIRA|https://roundup.it.su.se/jira/browse/HEIMDAL]] and should be sent to [[heimdal-bugs@h5l.org|heimdal-bugs@h5l.org]]. Here is the PGP key for [[security sensitive bug reports|http://www.h5l.org/pgp-contact.txt]] (key id 3B81827E).  
+
+Please include information on what machine and operating system (including version) you are running, what you are trying to do, what happens, what you think should have happened, an example for us to repeat, the output you get when trying the example, and a patch for the problem if you have one. Please make any patches with diff -u or diff -c.
+
+Suggestions, comments and other non bug reports are also welcome.
+
+h2. **Mail List**
+
+There are two mailing lists with talk about Heimdal. [[heimdal-announce@sics.se|http://list.sics.se/sympa/info/heimdal-announce]] is a low-volume announcement list, while [[heimdal-discuss@sics.se|https://list.sics.se/sympa/info/heimdal-discuss]] is for general discussion. Send a message to majordomo@sics.se to subscribe or use the web interface for [[heimdal-announce|https://list.sics.se/sympa/info/heimdal-announce]] and [[heimdal-discuss|https://list.sics.se/sympa/info/heimdal-discuss]].
+
+h2. **Mail Archives**
+
+Mail list archives are available from:
+
+* [[ml-archive|http://www.stacken.kth.se/lists/heimdal-discuss/index.php]]
+* [[mail-archive|http://www.mail-archive.com/heimdal-discuss@sics.se/]]
+* [[gmane|http://news.gmane.org/gmane.comp.encryption.kerberos.heimdal.general]].
+
+
+h2. **Status**
+
+Heimdal is active at this time and has the following features (this does not mean any of this works):
+
+    * a stub generator and a library to encode/decode/whatever ASN.1/DER stuff
+    * a libkrb5 library that should be possible to get to work with simple applications
+    * a GSS-API library
+    * kinit, klist, kdestroy
+    * telnet, telnetd
+    * rsh, rshd
+    * popper, push (a movemail equivalent)
+    * ftp, and ftpd
+    * a library libkafs for authenticating to AFS and a program afslog that uses it
+    * some simple test programs
+    * a KDC that supports most things; optionally, it may also support Kerberos V4 and kaserver,
+    * simple programs for distributing databases between a KDC master and slaves
+    * a password changing daemon kpasswdd, library functions for changing passwords and a simple client
+    * some kind of administration system
+    * Kerberos V4 support in many of the applications. 
+
+h2. Contributions
+
+Helping the Heimdal project
+
+*Improving the documentation*
+
+The documentation to the Heimdal is quite good, but we can get better. If you have any suggestions, don't hesitate to send text/comments to [[heimdal-bugs@h5l.org|mailto:heimdal-bugs@h5l.org]]. 
+
+**Adding tests to the regression suite**
+
+When you have a bug, think (and ask us) if its possible to do automated check if what is broken works. This way you'll make sure the bug is not reintroduced again when its fixed. It's boring to report broken functionality over and over again, so if you help us with this you don't have to.
+
+If you think this sounds just like what we asked of you earlier in regard to Reporting bugs its because its the next step after fixing a bug. Making sure we never see it again.
+
+You send the new tests and questions to [[heimdal-bugs@h5l.org|mailto:heimdal-bugs@h5l.org]].
+
+**Buildbot**
+
+[[Buildbot|http://www.buildbot.net/]] allows automated testing of Heimdal. If you can contribute cpu resources, or os installation that run ON i386 in vmware to build please let us know.
+
+Software that needs to be installed for testing:
+
+    * yacc/byacc/bison
+    * lex/flex
+    * automake
+    * autoconf
+    * libtool
+    * makeinfo
+    * unzip
+    * buildbot
+
+*Thank you!*
+
+Thank you for helping to make Heimdal better.
