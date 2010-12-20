@@ -22,7 +22,7 @@ Other free versions of Kerberos are available from [[MIT|http://web.mit.edu/kerb
 
 h2. Code/Download
 
-The code is currently at release [[1.4|http://www.h5l.org/releases.html?show=1.4]] and is available at [[www.h5l.org/dist/|www.h5l.org/dist/,]] and is mirrored by [[SUNET|ftp://ftp.sunet.se/pub/unix/admin/mirror-pdc/heimdal/src/]]. Also available are the [[source code|http://www.h5l.org/sources.html]] and [[older release histories|http://www.h5l.org/releases/]]. You can browse the source code using [[repo.or.cz|http://repo.or.cz/w/heimdal.git]] or [[github|http://github.com/heimdal/heimdal]].
+The code is currently at release [[1.4|http://www.h5l.org/releases.html?show=1.4]] and is available at [[www.h5l.org/dist/|http://www.h5l.org/dist/]] and is mirrored by [[Sunet|ftp://ftp.sunet.se/pub/unix/admin/mirror-pdc/heimdal/src/]]. Also available are the [[source code|http://www.h5l.org/sources.html]] and [[older release histories|http://www.h5l.org/releases/]]. You can browse the source code using [[repo.or.cz|http://repo.or.cz/w/heimdal.git]] or [[github|http://github.com/heimdal/heimdal]].
 
 **Heimdal git repository**
 
