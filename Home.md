@@ -1,6 +1,6 @@
-h1. Welcome to the Heimdal wiki!
+#Welcome to the Heimdal wiki!
 
-h2. What is Heimdal/Kerberos?
+## What is Heimdal/Kerberos?
 
 Heimdal is a free implementation of the [[Kerberos V|http://www.ietf.org/rfc/rfc1510.txt]] network authentication protocol, which is a system for authenticating users and services on a network. 
 
@@ -19,7 +19,7 @@ The name Kerberos comes from Κέρϐερος in Greek or Cerberus in Latin, it 
 
 Other free versions of Kerberos are available from [[MIT|http://web.mit.edu/kerberos/www/]] and [[Shishi|http://josefsson.org/shishi/]]. Microsoft Windows and Sun's Java come with implementations of Kerberos. 
 
-h2. Code/Download
+## Code/Download
 
 The code is currently at release [[1.4|http://www.h5l.org/releases.html?show=1.4]] and is available at [[www.h5l.org/dist/|http://www.h5l.org/dist/]] and is mirrored by [[Sunet|ftp://ftp.sunet.se/pub/unix/admin/mirror-pdc/heimdal/src/]]. Also available are the [[source code|http://www.h5l.org/sources.html]] and [[older release histories|http://www.h5l.org/releases/]]. You can browse the source code using [[repo.or.cz|http://repo.or.cz/w/heimdal.git]] or [[github|http://github.com/heimdal/heimdal]].
 
@@ -27,32 +27,35 @@ The code is currently at release [[1.4|http://www.h5l.org/releases.html?show=1.4
 
 To pull down the Heimdal git repository use the following commands. To read more about git, read the [[Git Community book|http://book.git-scm.com/]]. 
 
-@git clone git://svn.h5l.org/heimdal.git@
+`git clone git://svn.h5l.org/heimdal.git`
 
 **Heimdal master (development branch)**
 
-	@git clone git://svn.h5l.org/heimdal.git@
-	@cd heimdal@	
-	@autoreconf -f -i@
+`git clone git://svn.h5l.org/heimdal.git`
+`cd heimdal`	
+`autoreconf -f -i`
 
 **Heimdal 1.2 release branch**
 
-	@git clone git://svn.h5l.org/heimdal.git
-	cd heimdal
-	git checkout -b heimdal-1-2-branch origin/heimdal-1-2-branch
-	autoreconf -f -i@
+`git clone git://svn.h5l.org/heimdal.git
+cd heimdal
+git checkout -b heimdal-1-2-branch origin/heimdal-1-2-branch
+`autoreconf -f -i`
       
 
 All code is signed with Heimdal's [[signing key|http://www.h5l.org/pgp-signing.txt]]. 
 
-h2. Bug reports, Project Status, Contributors, and Mailing list
+Project [[Acknowledgements|Acknowledgements]]  
+Heimdal / Kerberos [[Copyrights and Licenses information|Copyrights-and-Licenses]] 
+
+## Bug reports, Project Status, Contributions, and Mailing list
 
 There are several ways you can contribute to the Heimdal Project, follow the projects status, submit bug reports or subscribe to the mailing lists. 
 
 [[Bug reports, Project Status, and Mailing list]]
 
 
-h2. Heimdal documentation
+## Heimdal documentation
 
 * [[Info documentation (manual)|http://www.h5l.org/manual/HEAD/info/heimdal/]]
 * [[Building and Installing]]
@@ -66,11 +69,10 @@ h2. Heimdal documentation
 * [[Acknowledgments]]
 * [[Copyrights and Licenses]]
 
-h2. Heimdal API documentation
+## Heimdal API documentation
 * [[GSS-API|http://www.h5l.org/manual/HEAD/gssapi/]] - GSS-API interface
 * [[krb5|http://www.h5l.org/manual/HEAD/krb5/]] - Kerberos 5 API
 * [[ntlm|http://www.h5l.org/manual/HEAD/ntlm/]] - NTLMv1 and v2 API
 * [[wind|http://www.h5l.org/manual/HEAD/wind/]] - stringprep library with unicode functions
 * [[hx509|http://www.h5l.org/manual/HEAD/hx509/]] - X.509 library
 * [[hcrypto|http://www.h5l.org/manual/HEAD/hcrypto/]] - Crypto library, API comptible with OpenSSL's libcrypto (enough for Heimdal to link with either)
-
