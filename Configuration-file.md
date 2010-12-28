@@ -2,7 +2,7 @@ There is a sample krb5.conf supplied with the distribution.
 
 The configuration file is a hierarchical structure consisting of sections, each containing a list of bindings (either variable assignments or subsections). A section starts with "["section-name"]". A binding consists of a left hand side, an equal sign ("=") and a right hand side (the left hand side tag must be separated from the equal sign with some whitespace). Subsections have a "{" as the first non-whitespace character after the equal sign. All other bindings are treated as variable assignments. The value of a variable extends to the end of the line. 
 
-` [section1]
+    ` [section1]
              a-subsection = {
                      var = value1
                      other-var = value with {}
