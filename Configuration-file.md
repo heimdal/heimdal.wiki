@@ -22,7 +22,7 @@ The `libdefaults` section contains a list of library configuration parameters, s
 
 To continue with the realm setup, you will have to create a configuration file, with contents similar to the following. 
 
-`[libdefaults]
+    `[libdefaults]
              default_realm = MY.REALM
      [realms]
              MY.REALM = {
