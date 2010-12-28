@@ -8,13 +8,13 @@ The keys of all the principals are stored in the database. If you choose to, the
      Master key:
      Verifying password - Master key:
 
-If you want to generate a random master key you can use the *--random-key* flag to kstash. This will make sure you have a good key on which attackers can't do a dictionary attack.
+If you want to generate a random master key you can use the  *'--random-key'*  flag to kstash. This will make sure you have a good key on which attackers can't do a dictionary attack.
 
 If you have a master key, make sure you make a backup of your master key file; without it backups of the database are of no use.
 
-To initialize the database use the *`[[kadmin|kadmin]]`* program, with the *-l* option (to enable local database mode). First issue a `init MY.REALM` command. This will create the database and insert default principals for that realm. You can have more than one realm in one database, so *init* does not destroy any old database.
+To initialize the database use the *`[[kadmin|kadmin]]`* program, with the *'-l'* option (to enable local database mode). First issue a *'init MY.REALM'* command. This will create the database and insert default principals for that realm. You can have more than one realm in one database, so *init* does not destroy any old database.
 
-Before creating the database *init* will ask you some questions about maximum ticket lifetimes.
+Before creating the database *`init`* will ask you some questions about maximum ticket lifetimes.
 
 After creating the database you should probably add yourself to it. You do this with the `[[add|kadmin]]` command. It takes as argument the name of a principal. The principal should contain a realm, so if you haven't set up a default realm, you will need to explicitly include the realm.
 
