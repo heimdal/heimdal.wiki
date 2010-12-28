@@ -12,7 +12,7 @@ The configuration file is a hierarchical structure consisting of sections, each 
              }
              var = some other value
      [section2]
-             var = yet another value`
+             var = yet another value
 
 In this manual, names of sections and bindings will be given as strings separated by slashes ("/"). The `other-var` variable will thus be `section1/a-subsection/other-var`.
 
@@ -22,7 +22,7 @@ The `libdefaults` section contains a list of library configuration parameters, s
 
 To continue with the realm setup, you will have to create a configuration file, with contents similar to the following. 
 
-    `[libdefaults]
+    [libdefaults]
              default_realm = MY.REALM
      [realms]
              MY.REALM = {
@@ -32,6 +32,6 @@ To continue with the realm setup, you will have to create a configuration file, 
                      kdc = [2001:6b0:1:ea::100]:88
              }
      [domain_realm]
-             .my.domain = MY.REALM`
+             .my.domain = MY.REALM
 
 If you use a realm name equal to your domain name, you can omit the `libdefaults`, and `domain_realm`, sections. If you have a DNS SRV-record for your realm, or your Kerberos server has DNS CNAME `kerberos.my.realm`, you can omit the "realms" section too. 
