@@ -71,6 +71,7 @@ There are several ways you can contribute to the Heimdal Project, follow the pro
 * [[Windows compatibility]]
 * [[Programming with Kerberos]]
 * [[Migration]]
+* [[Administrative Tools|Administrative-tools]]
 * [[Acknowledgments]]
 * [[Copyrights and Licenses]]
 
