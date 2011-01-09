@@ -1,4 +1,4 @@
-##Serving Kerberos 4/524/kaserver
+##Serving Kerberos 4 /524/ kaserver
 
 Heimdal can be configured to support 524, Kerberos 4 or kaserver. All these services are turned off by default. Kerberos 4 is always supported by the KDC, but the Kerberos 4 client support depends on Kerberos 4 support having been included at compile-time, using `--with-krb4=dir`. 
 
