@@ -25,7 +25,7 @@ To setup a realm you will first have to create a configuration file: /etc/krb5.c
 
 [[Testing clients and servers]]
 
-[[Slave Servers]]
+[[Slave-servers-and-incremental-propagation|Slave Servers and incremental propagation]]
 
 [[Incremental propagation]]
 
