@@ -10,4 +10,4 @@ The Kerberos configuration file can be checked using the verify_krb5_conf tool w
 *    [[kadmin|kadmin]] *syntax*
 
 
-kadmin has a built in database checker which will check for common configuration errors that will cause later problems. Common checks  are for the existence and presence of flags on important principals. The database check by run by the following command :  `kadmin -l check REALM.EXAMPLE.ORG`
+kadmin has a built in database check which can check for common configuration errors that will cause problems. The most common checks are for the existence and presence of flags on important principal accounts within the database. The database check can by run by issuing the  following command :  `kadmin -l check REALM.EXAMPLE.ORG`
