@@ -16,11 +16,16 @@ Salting is used to make it harder to pre-calculate all possible keys. Using a sa
 
 >_[[etype|Encryption-types-and-salting]]_ is the encryption type:  
 
- >**_des-cbc-crc_**:      DES Cipher - CBC mode - CRC HMAC - 56 bit key length  
- >**_des-cbc-md4_**: DES Ciper - CBC mode - MD4 HMAC - 56 bit key length  
- >**_des-cbc-crc_**: DES Cipher -CBC mode -CRC HMAC - 3 56 bit key lengths  
- >**_des3-cbc-sha1_**:DES Cipher -CBC mode -SHA1 96 bits -  3 56 bit key lengths  
- >**_aes256-cts-hmac-sha1-96_**: AES Cipher – CBC+CTS mode – SHA1-96 bits – 256 bit key length  
+ >**_des-cbc-crc_**:     DES Cipher - CBC mode - CRC HMAC - 56 bit key length  
+
+ >**_des-cbc-md4_**:   DES Ciper - CBC mode - MD4 HMAC - 56 bit key length  
+
+ >**_des-cbc-crc_**:      DES Cipher -CBC mode -CRC HMAC - 3 56 bit key lengths  
+
+ >**_des3-cbc-sha1_**: DES Cipher -CBC mode -SHA1 96 bits -  3 56 bit key lengths  
+
+ >**_aes256-cts-hmac-sha1-96_**: AES Cipher – CBC+CTS mode – SHA1-96 bits – 256 bit key length    
+ 
 
 >_[[salt-type|Encryption-types-and-salting]]_ is the type of salt: _pw-salt_ or _afs3-salt_, and the salt-string is the string that will be used as salt (remember that if the salt is appended/prepended, the empty salt "" is the same thing as no salt at all). Common types of salting include:
 
@@ -29,7 +34,7 @@ Salting is used to make it harder to pre-calculate all possible keys. Using a sa
 
 >** v5** (or pw-salt)
 
- >**_pw-salt_** uses the default salt for each encryption type is specified for. If the encryption type _etype_ isn't given, default encryptions will be used.
+ >**_pw-salt_** uses the default salt for each encryption type it is specified for. If the encryption type _etype_ isn't given, default encryptions will be used.
 
 >** afs3-salt **
- _afs3-salt_ is the salt that is used with Transarc kaserver. It's the cell name appended to the password. 
+ _afs3-salt_ is the salt that is used with Transarc kaserver. It is the cell name appended to the password. 
