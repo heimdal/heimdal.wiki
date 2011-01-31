@@ -23,13 +23,11 @@ To setup a realm you will first have to create a configuration file: /etc/krb5.c
 
 [[Password changing]]
 
-[[Testing clients and servers]]
-
 [[Slave-servers-and-incremental-propagation|Slave Servers and incremental propagation]]
 
-[[Incremental propagation]]
-
 [[Encryption types and salting]]
+
+[[Credential cache server - KCM]]
 
 [[Cross realm]]
 
