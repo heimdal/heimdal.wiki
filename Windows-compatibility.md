@@ -8,4 +8,4 @@ The big problem with the Kerberos implementation in Windows is that the availabl
 * [[Encryption types|Windows encryption types]]
 * [[Authorization data|Authorization data]]
 * [[Quirks of Windows 2000 KDC|Windows 2000 quirks]]
-* [[Useful links when reading about the Windows|Helpful Windows links]] 
+* [[Useful links about Windows|Helpful Windows links]] 
