@@ -1,4 +1,4 @@
-##Useful links when reading about the Windows
+##Useful links about Windows
 
 See also our paper presented at the 2001 Usenix Annual Technical Conference, available in the proceedings or at [[http://www.usenix.org/publications/library/proceedings/usenix01/freenix01/westerlund.html]].
 
