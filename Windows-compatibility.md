@@ -4,7 +4,7 @@ The big problem with the Kerberos implementation in Windows is that the availabl
 
 * [[Configuring Windows to use a Heimdal KDC|Windows Heimdal Configuration]]
 * [[Inter-Realm keys (trust) between Windows and a Heimdal KDC|Windows Interrealm]]
-* [[Create account mappings[[Windows account mapping]]
+* [[Create account mappings|Windows account mapping]]
 * [[Encryption types|Windows encryption types]]
 * [[Authorization data|Authorization data]]
 * [[Quirks of Windows 2000 KDC[Windows 2000 quirks]]
