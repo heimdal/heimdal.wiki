@@ -1,4 +1,4 @@
-Principal conversion issues
+# Principal conversion issues
 
 First, Kerberos 4 and Kerberos 5 principals are different. A version 4 principal consists of a name, an instance, and a realm. A version 5 principal has one or more components, and a realm (the terms “name” and “instance” are still used, for the first and second component, respectively). Also, in some cases the name of a version 4 principal differs from the first component of the corresponding version 5 principal. One notable example is in the “host” type principals, in version 4 the name is '_rcmd_' (for “remote command”), but in version 5 the name is _host_. For the class of principals that have a hostname as instance, there is an other major difference Kerberos 4 uses only the first component of the hostname, whereas Kerberos 5 uses the fully qualified hostname.
 
