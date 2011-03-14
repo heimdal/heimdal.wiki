@@ -6,7 +6,7 @@ Install Windows, and create a new controller (Active Directory Server) for the d
 
 By default the trust will be non-transitive. This means that only users directly from the trusted domain may authenticate. This can be changed to transitive by using the _netdom.exe_ tool. _netdom.exe_ can also be used to add trust between two realms.
 
-You need to tell Windows on what hosts to find the KDCs for the non-Windows realm with ksetup, see [[ Configuring Windows to use a Heimdal KDCWindows-Heimdal-Configuration]]|.
+You need to tell Windows on what hosts to find the KDCs for the non-Windows realm with ksetup, see [[ Configuring Windows to use a Heimdal KDC|Windows Heimdal Configuration]].
 
 This needs to be done on all computers that want enable cross-realm login with _Mapped Names_.
 
