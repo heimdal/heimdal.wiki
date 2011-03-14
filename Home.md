@@ -66,7 +66,7 @@ There are several ways you can contribute to the Heimdal Project, follow the pro
 * [[Building and Installing]]
 * [[Setting up a realm]]
 * [[Applications]]
-* [[Things in search for a better place]]
+* [[Cisco IOS and Kerberos 5]]
 * [[Kerberos 4 issues]]
 * [[Windows compatibility]]
 * [[Programming with Kerberos]]
