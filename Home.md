@@ -73,8 +73,6 @@ There are several ways you can contribute to the Heimdal Project, follow the pro
 * [[Migration]]
 * [[Administrative Tools|Administrative-tools]]
 * [[Configuration Files|Configuration-Files]]
-* [[Acknowledgments]]
-* [[Copyrights and Licenses]]
 
 ## Heimdal API documentation
 * [[GSS-API|http://www.h5l.org/manual/HEAD/gssapi/]] - GSS-API interface
