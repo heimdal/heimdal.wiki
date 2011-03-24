@@ -105,5 +105,5 @@ The Samba domain and the Kerberos realm can have different names since arcfour's
 
 First, you should set up Samba and get that working with LDAP backend.
 
-Now you can proceed as in See Using LDAP to store the database. Heimdal will pick up the Samba LDAP entries if they are in the same search space as the Kerberos entries. 
+Now you can proceed as in to Use LDAP to store the database. Heimdal will pick up the Samba LDAP entries if they are in the same search space as the Kerberos entries. 
 
