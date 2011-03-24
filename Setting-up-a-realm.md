@@ -21,4 +21,4 @@ To setup a realm you will first have to create a configuration file: /etc/krb5.c
 [[Setting up DNS]]  
 [[Using LDAP to store the database]]  
 [[Providing Kerberos credentials to servers and programs]]  
-[[Setting up PK-INIT]]   
+[[Setting up PK-INIT and Certificates|Setting-up-PK-INIT-and-Certificates]]   
