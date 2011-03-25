@@ -21,3 +21,5 @@ Find a sample population of your users and check what programs they use, you can
 1.  Let all users use the Kerberos 5 tools by default.
 1.  Turn off services that do not need Kerberos 4 authentication.  
 Things that may be hard to get away with are old programs with support for Kerberos 4. For example old Eudora installations using KPOP, and Zephyr. Eudora can use the Kerberos 4 kerberos in the Heimdal kdc. 
+
+Please see also: [[Kerberos 4 issues|Kerberos-4-issues]]
