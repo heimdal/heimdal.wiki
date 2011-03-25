@@ -8,6 +8,7 @@ It is built upon the assumption that the network is “unsafe”. For example, d
 
 The name Kerberos comes from Κέρϐερος in Greek or Cerberus in Latin, it describes the fierce three-headed dog with the tail of a dragon, and the heads of multiple snakes along his back who stands vigilantly in place to prevent the passage of unauthorized persons. -Apollodorus II. v. xi-xii.
 
+[[Read a more technical explanation on Kerberos, attacks, and strategies.| what is kerberos]]
 
  The goals of Heimdal are to: 
 
