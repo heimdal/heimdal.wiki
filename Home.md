@@ -22,7 +22,7 @@ Other free versions of Kerberos are available from [[MIT|http://web.mit.edu/kerb
 
 ## Code/Download
 
-The code is currently at release [[1.4|http://www.h5l.org/releases.html?show=1.4]] and is available at [[www.h5l.org/dist/|http://www.h5l.org/dist/]] and is mirrored by [[Sunet|ftp://ftp.sunet.se/pub/unix/admin/mirror-pdc/heimdal/src/]]. Also available are the [[source code|http://www.h5l.org/sources.html]] and [[older release histories|http://www.h5l.org/releases/]]. You can browse the source code using [[repo.or.cz|http://repo.or.cz/w/heimdal.git]] or [[github|http://github.com/heimdal/heimdal]].
+The code is currently at release [[1.5|http://www.h5l.org/releases.html?show=1.5]] and is available at [[www.h5l.org/dist/|http://www.h5l.org/dist/]] and is mirrored by [[Sunet| ftp://ftp.sunet.se/pub/unix/admin/mirror-pdc/heimdal/src//]]. Also available are the [[source code|http://www.h5l.org/sources.html]] and [[older release histories|http://www.h5l.org/releases/]]. You can browse the source code using [[repo.or.cz|http://repo.or.cz/w/heimdal.git]] or [[github|http://github.com/heimdal/heimdal]].
 
 **Heimdal git repository**
 
@@ -38,13 +38,13 @@ To pull down the Heimdal git repository use the following commands. To read more
 
 `autoreconf -f -i`
 
-**Heimdal 1.2 release branch**
+**Heimdal 1.5 release branch**
 
 `git clone git://svn.h5l.org/heimdal.git`
 
 `cd heimdal`
 
-`git checkout -b heimdal-1-2-branch origin/heimdal-1-2-branch`
+`git checkout -b heimdal-1-5-branch origin/heimdal-1-5-branch`
 
 `autoreconf -f -i`
       
