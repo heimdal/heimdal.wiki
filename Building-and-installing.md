@@ -1,23 +1,22 @@
 **Building and Installing**
 
-Heimdal uses GNU Autoconf to configure for specific hosts, and GNU Automake to manage makefiles. If this is new to you, the short instruction is to run the configure script in the top level directory, and when that finishes make.
+Heimdal uses GNU Autoconf to configure for specific hosts, and GNU Automake to manage makefiles. If this is new to you the short instruction is to run the configure script in the top level directory and when that finishes make. If you want to build the distribution in a different directory from the source directory, you will need a make that implements VPATH correctly, such as GNU make.
+
+System requirements to build the distribution.
+
+* A compiler that supports a ``loose'' ANSI C mode, such as gcc or clang
+* lex or flex
+* awk
+* yacc or (yacc via) bison
+* a socket library
+* Berkeley DB or any of the BDB replacements for building the server side. NDBM on solaris doesn't support large data, so there is no write support for NDBM any longer.
+
+If everything is in place: 
 
 `$ ./configure`
 
 `$ make `
 	
-
-If you want to build the distribution in a different directory from the source directory, you will need a make that implements VPATH correctly, such as GNU make.
-
-You will need to build the distribution:
-
-* A compiler that supports a ``loose'' ANSI C mode, such as gcc or clang
-* lex or flex
-* awk
-* yacc or bison
-* a socket library
-* Berkeley DB or any of the BDB replacements for building the server side. NDBM on solaris doesn't support large data, so there is no write support for NDBM any longer.
-
 When everything is built, you can install by doing
 
 `$ make install`
@@ -25,7 +24,7 @@ When everything is built, you can install by doing
 The default location for installation is usr/heimdal, but this can be changed by running configure with --prefix argument.
 
 `$ ./configure --prefix=/some/other/place`
-	
+
 
 If you need to change the default behavior, configure understands the following options:
 
