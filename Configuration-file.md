@@ -33,5 +33,9 @@ To continue with the realm setup, you will have to create a configuration file, 
              }
      [domain_realm]
              .my.domain = MY.REALM
+    [logging]
+              kdc = FILE:/var/log/krb5kdc.log
+              admin_server = FILE:/var/log/kadmind.log
+
 
 If you use a realm name equal to your domain name, you can omit the `libdefaults`, and `domain_realm`, sections. If you have a DNS SRV-record for your realm, or your Kerberos server has DNS CNAME `kerberos.my.realm`, you can omit the "realms" section too. 
