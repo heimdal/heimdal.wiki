@@ -6,7 +6,7 @@ All Kerberos servers for a realm must have the same database so that they presen
 
 Each slave server needs a database directory, the master key (if it was used for the database) and a keytab with the principal `hprop/hostname`. Add the principal with the `[[ktutil|ktutil]]` command and start `hpropd`, as follows: 
 
-  slave# ktutil get -p foo/admin hprop/`hostname`
+     slave# ktutil get -p foo/admin hprop/`hostname`
      slave# mkdir /var/heimdal
      slave# hpropd
 
