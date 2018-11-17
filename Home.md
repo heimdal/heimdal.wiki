@@ -81,4 +81,4 @@ There are several ways you can contribute to the Heimdal Project, follow the pro
 * [[ntlm|http://www.h5l.org/manual/HEAD/ntlm/]] - NTLMv1 and v2 API
 * [[wind|http://www.h5l.org/manual/HEAD/wind/]] - stringprep library with unicode functions
 * [[hx509|http://www.h5l.org/manual/HEAD/hx509/]] - X.509 library
-* [[hcrypto|http://www.h5l.org/manual/HEAD/hcrypto/]] - Crypto library, API comptible with OpenSSL's libcrypto (enough for Heimdal to link with either)
+* [[hcrypto|http://www.h5l.org/manual/HEAD/hcrypto/]] - Crypto library, API compatible with OpenSSL's libcrypto (enough for Heimdal to link with either)
