@@ -62,7 +62,7 @@ Do not use the mmap system call. Normally, configure detects if there is a worki
 
 **Cross compiling Heimdal NetBSD/evbarm on NetBSD/i386**
 
-This description uses [[NetBSD|http://netbds.org]] as a guide to cross compile Heimdal. We use NetBSD to show how do do it because NetBSD is very friendly to cross compilers.
+This description uses [[NetBSD|http://netbsd.org]] as a guide to cross compile Heimdal. We use NetBSD to show how do do it because NetBSD is very friendly to cross compilers.
 
 We assume you are running as root on a i386 installation for simplicity.
 
