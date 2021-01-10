@@ -22,7 +22,7 @@ Remember that if the client would accept any certificate as the KDC's certificat
 
 ## Client certificate
 
-The client certificate may need to have a EKU id-pkekuoid (1.3.6.1.5.2.3.4) set depending on the certifiate on the KDC.
+The client certificate may need to have a EKU id-pkekuoid (1.3.6.1.5.2.3.4) set depending on the certificate on the KDC.
 
 It possible to store the principal (if allowed by the KDC) in the certificate and thus delegate responsibility to do the mapping between certificates and principals to the CA.
 
