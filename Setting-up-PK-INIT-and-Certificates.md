@@ -1,4 +1,4 @@
-#Setting up PK-INIT
+# Setting up PK-INIT
 
 PK-INIT leverages an existing PKI (public key infrastructure), using certificates to get the initial ticket (usually the krbtgt ticket-granting ticket).
 
@@ -6,11 +6,11 @@ To use PK-INIT you must first have a PKI. If you don't have one now is the time 
 
 A mapping between the PKI certificate and what principals that certificate is allowed to use must exist. There are several ways to do this. The administrator can use a configuration file, store the principal in the SubjectAltName extension of the certificate, or store the mapping in the principals entry in the kerberos database.
 
-#Certificates
+# Certificates
 
 This section documents the requirements on the KDC and client certificates and the format used in the id-pkinit-san OtherName extention.   
 
-##KDC certificate  
+## KDC certificate  
 
 The certificate for the KDC has serveral requirements.
 
@@ -20,7 +20,7 @@ The client is not required by the standard to check the server certificate for t
 
 Remember that if the client would accept any certificate as the KDC's certificate, the client could be fooled into trusting something that isn't a KDC and thus expose the user to giving away information (like a password or other private information) that it is supposed to keep secret. 
 
-##Client certificate
+## Client certificate
 
 The client certificate may need to have a EKU id-pkekuoid (1.3.6.1.5.2.3.4) set depending on the certifiate on the KDC.
 
@@ -31,7 +31,7 @@ This behavior is controlled by KDC configuration option:
      [kdc]
      	pkinit_principal_in_certificate = yes
 
-###Using KRB5PrincipalName in id-pkinit-san
+### Using KRB5PrincipalName in id-pkinit-san
 
 The OtherName extention in the GeneralName is used to do the mapping between certificate and principal. For the KDC certificate, this stores the krbtgt principal name for that KDC. For the client certificate, this stores the principal for which that certificate is allowed to get tickets.
 
@@ -49,7 +49,7 @@ The data part of the OtherName is filled with the following DER encoded ASN.1 st
 
 where Realm and PrincipalName is defined by the Kerberos ASN.1 specification. 
 
-##Name certificates using hx509
+## Name certificates using hx509
 
 hx509 is the X.509 software used in Heimdal to handle certificates. hx509 supports several different syntaxes for specifying certificate files or formats. Several formats may be used: PEM, certificates embedded in PKCS#12 files, certificates embedded in PKCS#11 devices, and raw DER encoded certificates.
 
@@ -95,7 +95,7 @@ _PKCS12:_
 
               PKCS12:/path/to/file.pfx
          
-##Configure the Kerberos software
+## Configure the Kerberos software
 
 First configure the client's trust anchors and what parameters to verify. See the subsections below for how to do that. Then, you can use kinit to get yourself tickets. For example:
 
@@ -118,7 +118,7 @@ Using PKCS#11 it can look like this instead:
      
        Issued           Expires          Principal
      Mar 26 23:40:10  Mar 27 09:40:10  krbtgt/EXAMPLE.ORG@EXAMPLE.ORG
-##Configure the client
+## Configure the client
 
      [appdefaults]
      	pkinit_anchors = FILE:/path/to/trust-anchors.pem
@@ -131,7 +131,7 @@ Using PKCS#11 it can look like this instead:
      		pkinit_win2k_require_binding = yes
      	}
      
-##Configure the KDC
+## Configure the KDC
 
      [kdc]
      	enable-pkinit = yes
@@ -143,7 +143,7 @@ Using PKCS#11 it can look like this instead:
      	pkinit_win2k_require_binding = yes
      	pkinit_principal_in_certificate = no
 
-###Using pki-mapping file
+### Using pki-mapping file
 
 Note that the file name is space sensitive.
 
@@ -152,9 +152,9 @@ Note that the file name is space sensitive.
      lha@EXAMPLE.ORG:C=SE,O=Stockholm universitet,CN=Love,UID=lha
      lha@EXAMPLE.ORG:CN=Love,UID=lha
 
-##Use hxtool to create certificates
+## Use hxtool to create certificates
 
-###Generate certificates
+### Generate certificates
 
 First, you need to generate a CA certificate. This example creates a CA certificate that will be valid for 10 years.
 
@@ -197,11 +197,11 @@ hxtool also contains a tool that will validate certificates according to rules f
 
      hxtool validate FILE:user.pem
 
-##Use OpenSSL to create certificates
+## Use OpenSSL to create certificates
 
 This section tries to give the CA owners hints how to create certificates using OpenSSL (or CA software based on OpenSSL). 
 
-###Using OpenSSL to create certificates with krb5PrincipalName  
+### Using OpenSSL to create certificates with krb5PrincipalName  
 
 To make OpenSSL create certificates with krb5PrincipalName, use an openssl.cnf as described below. To see a complete example of creating client and KDC certificates, see the test-data generation script lib/hx509/data/gen-req.sh in the source-tree. The certicates it creates are used to test the PK-INIT functionality in tests/kdc/check-kdc.in.
 
@@ -228,9 +228,9 @@ Command usage:
      openssl x509 -extensions user_certificate
      openssl ca -extensions user_certificate
 
-##Using PK-INIT with Windows
+## Using PK-INIT with Windows
 
-##Client configuration 
+### Client configuration 
 Clients using a Windows KDC with PK-INIT need configuration since windows uses pre-standard format and this can't be autodetected.
 
 The pkinit_win2k_require_binding option requires the reply for the KDC to be of the new, secure, type that binds the request to reply. Before, clients could fake the reply from the KDC. To use this option you have to apply a fix from Microsoft.
@@ -240,11 +240,11 @@ The pkinit_win2k_require_binding option requires the reply for the KDC to be of 
                      pkinit_win2k = yes
                      pkinit_win2k_require_binding = no
      	}
-###Certificates
+#### Certificates
 
 The client certificates need to have the extended keyusage “Microsoft Smartcardlogin” (openssl has the OID shortname msSmartcardLogin).
 
 See Microsoft Knowledge Base Article - 281245 “Guidelines for Enabling Smart Card Logon with Third-Party Certification Authorities” for a more extensive description of how set setup an external CA so that it includes all the information required to make a Windows KDC happy.
 
-###Configure Windows 2000 CA
+### Configure Windows 2000 CA
 To enable Microsoft Smartcardlogin for certificates in your Windows 2000 CA, you want to look at Microsoft Knowledge Base Article - 313274 “HOW TO: Configure a Certification Authority to Issue Smart Card Certificates in Windows”. 
