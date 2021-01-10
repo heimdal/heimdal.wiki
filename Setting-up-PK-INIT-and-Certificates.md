@@ -192,7 +192,7 @@ You need to change –subject and –pk-init-principal in the command below to s
          --subject="uid=lha,DC=test,DC=h5l,DC=se" \
          --certificate="FILE:user.pem"
 
-###Validate the certificate
+### Validate the certificate
 hxtool also contains a tool that will validate certificates according to rules from the PKIX document. These checks are not complete, but they provide a good test of whether you got all of the basic bits right in your certificates.
 
      hxtool validate FILE:user.pem
