@@ -154,7 +154,7 @@ Note that the file name is space sensitive.
 
 ### For iOS clients: enable tcp and configure the _tcp SRV record in the DNS to point to the KDC
 
-Some clients, such as the one embedded in iOS, will switch from UDP to TCP during a pkinit exchange; to service these clients a non-UDP connection scheme such as TCP must be properly configured on the KDC and advertised in the DNS records for the realm.
+Some clients, such as the one embedded in iOS, will not continue with UDP once the KDC insists on pre-authentication with pkinit. To service these clients a non-UDP connection scheme such as TCP must be properly configured on the KDC and advertised in the DNS records for the realm.
 
 If you see messages in the KDC log such as 
 
@@ -162,6 +162,8 @@ If you see messages in the KDC log such as
 Need to use PA-ENC-TIMESTAMP/PA-PK-AS-REQ`
 
 followed by no further traffic, it is likely the client is trying to switch to a non-UDP scheme and has not been able to re-connect to the KDC.
+
+TCP is presumably the easiest scheme to enable, although it appears HTTP is supported as well.
 
 The iOS client looks up the SRV _kerberos._tcp.REALM record in the DNS to determine how to reach a KDC via TCP; it does not assume that it can reach a TCP server at the same address as it found a UDP server. If this still causes confusion, you can use XCode to inspect the logs of an iOS device; set the search filter to "Heimdal" in the Console Logs utility.
 
