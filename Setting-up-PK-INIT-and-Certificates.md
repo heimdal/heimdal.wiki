@@ -158,12 +158,12 @@ Some clients, such as the one embedded in iOS, will not continue with UDP once t
 
 If you see messages in the KDC log such as 
 
-`Client sent patypes: REQ-ENC-PA-REP                          
-Need to use PA-ENC-TIMESTAMP/PA-PK-AS-REQ`
+    Client sent patypes: REQ-ENC-PA-REP                          
+    Need to use PA-ENC-TIMESTAMP/PA-PK-AS-REQ
 
-followed by no further traffic, it is likely the client is trying to switch to a non-UDP scheme and has not been able to re-connect to the KDC.
+followed by no further traffic from the client, it is likely the client is trying to switch to a non-UDP scheme and has not been able to re-connect to the KDC.
 
-TCP is presumably the easiest scheme to enable, although it appears HTTP is supported as well.
+TCP is presumably the easiest scheme to enable, although it appears iOS supports HTTP. (Indeed, iOS uses a lightly modified version of Heimdal kerberos.)
 
 The iOS client looks up the SRV _kerberos._tcp.REALM record in the DNS to determine how to reach a KDC via TCP; it does not assume that it can reach a TCP server at the same address as it found a UDP server. If this still causes confusion, you can use XCode to inspect the logs of an iOS device; set the search filter to "Heimdal" in the Console Logs utility.
 
