@@ -2,7 +2,7 @@ h2. **Bug reports**
 
 If you find bugs in this software, make sure it is a genuine bug and not just a part of the code that isn't implemented.
 
-Bug reports are tracked using [GitHub issues](https://www.heimdal.software/heimdal/issues).
+Bug reports are tracked using [[GitHub issues|https://www.heimdal.software/heimdal/issues]].
 
 Here is the PGP key for [[security sensitive bug reports|http://www.h5l.org/pgp-contact.txt]] (key id 3B81827E).  
 
