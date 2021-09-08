@@ -136,19 +136,3 @@ The -XCClinker and perl snipet is to convince libtool to cross compile properly.
       $ make install DESTDIR=/root/evbarm
       $ file /root/evbarm/usr/heimdal/bin/kinit
       	  
-{{Image from h5l}}
-
-
-**Binary distributions**
-
-* [[MacOS/X|http://www.h5l.org/binaries.html#mac]]
-
-Mac OS X disk image (.dmg file) with and pkg installer is create for each release and is distributed in the [[main ftp area|http://www.h5l.org/dist/src/]] just next to the source code. 
-
-* [[RHEL5/Centos 5|http://www.h5l.org/binaries.html#centos]]
-
-Buchan Milne have built Mandriva packages he partly maintain for RHEL5/Centos 5, they are available at: [[rhel5|http://staff.telkomsa.net/packages/rhel5/heimdal/]]. 
-
-* [[Other|http://www.h5l.org/binaries.html#other]]
-
-Please contribute binaries to other platforms
