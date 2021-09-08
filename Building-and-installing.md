@@ -13,13 +13,17 @@ System requirements to build the distribution.
 
 If everything is in place: 
 
-`$ ./configure`
-
-`$ make `
+```bash
+$ sh autogen.sh # if building from git
+$ ./configure
+$ make
+```
 	
 When everything is built, you can install by doing
 
-`$ make install`
+```bash
+$ make install
+```
 
 The default location for installation is usr/heimdal, but this can be changed by running configure with --prefix argument.
 
