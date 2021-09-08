@@ -10,6 +10,8 @@ System requirements to build the distribution.
 * yacc or (yacc via) bison
 * a socket library
 * Berkeley DB or any of the BDB replacements for building the server side. NDBM on solaris doesn't support large data, so there is no write support for NDBM any longer.
+* Perl with JSON.pm
+* Python
 
 If everything is in place: 
 
@@ -25,10 +27,11 @@ When everything is built, you can install by doing
 $ make install
 ```
 
-The default location for installation is usr/heimdal, but this can be changed by running configure with --prefix argument.
+The default location for installation is `/usr/heimdal`, but this can be changed by running configure with --prefix argument.
 
-`$ ./configure --prefix=/some/other/place`
-
+```bash
+$ ./configure --prefix=/some/other/place`
+```
 
 If you need to change the default behavior, configure understands the following options:
 
@@ -38,7 +41,7 @@ DB is preferred before NDBM, but if you for some reason want to use NDBM instead
 
 * --disable-otp
 
- By default some of the application programs will build with support for one-time passwords (OTP). Use this option to disable that support.
+By default some of the application programs will build with support for one-time passwords (OTP). Use this option to disable that support.
 
 * --with-readline=dir
 
