@@ -1,32 +1,26 @@
-##Acknowledgments
+## Acknowledgments
 
-Eric Young wrote ``libdes``. Heimdal used to use libdes, without it
-kth-krb would never have existed. Since there are no longer any Eric
-Young code left in the library, we renamed it to libhcrypto.
+Eric Young wrote `libdes`.
+Heimdal used to use `libdes`, without it `kth-krb` would never have existed.
+Since there are no longer any Eric Young code left in the library, we renamed it to `libhcrypto`.
 
-All functions in libhcrypto have been re-implemented or used available
-public domain code. The core AES function where written by Vincent
-Rijmen, Antoon Bosselaers and Paulo Barreto.  The core DES SBOX
-transformation was written by Richard Outerbridge. `imath` that
-is used for public key crypto support is written by Michael
-J. Fromberger.
+All functions in `libhcrypto` have been re-implemented or used available public domain code.
+The core AES function where written by Vincent Rijmen, Antoon Bosselaers and Paulo Barreto.
+The core DES SBOX transformation was written by Richard Outerbridge.
+`imath` that is used for public key crypto support is written by Michael J. Fromberger.
 
-The University of California at Berkeley initially wrote `telnet`,
-and `telnetd`.  The authentication and encryption code of
-`telnet` and `telnetd` was added by David Borman (then of Cray
-Research, Inc).  The encryption code was removed when this was exported
-and then added back by Juha Eskelinen.
+The University of California at Berkeley initially wrote `telnet`, and `telnetd`.
+The authentication and encryption code of `telnet` and `telnetd` was added by David Borman (then of Cray Research, Inc).
+The encryption code was removed when this was exported and then added back by Juha Eskelinen.
 
 The `popper` was also a Berkeley program initially.
 
-Some of the functions in `libroken` also come from Berkeley by way
-of NetBSD/FreeBSD.
+Some of the functions in `libroken` also come from Berkeley by way of NetBSD/FreeBSD.
 
-`editline` was written by Simmule Turner and Rich Salz. Heimdal
-contains a modifed copy.
+`editline` was written by Simmule Turner and Rich Salz.
+Heimdal contains a modifed copy.
 
-The `getifaddrs` implementation for Linux was written by Hideaki
-YOSHIFUJI for the Usagi project.
+The `getifaddrs` implementation for Linux was written by Hideaki YOSHIFUJI for the Usagi project.
 
 The `pkcs11.h` headerfile was written by the Scute project.
 
@@ -60,7 +54,7 @@ Bugfixes, documentation, encouragement, and code has been contributed by:
 * Johan Ihrén
 * John Center
 * Jun-ichiro itojun Hagino
-* KAMADA Ken`ichi
+* KAMADA Ken’ichi
 * Ken Hornstein
 * Magnus Ahltorp
 * Marc Horowitz
@@ -88,8 +82,8 @@ Bugfixes, documentation, encouragement, and code has been contributed by:
 * Ted Percival
 * Victor Guerra
 * Zeqing Xia
-* Åke Sandgren 
+* Åke Sandgren
 
-...and we hope that those not mentioned here will forgive us.
+… and we hope that those not mentioned here will forgive us.
 
 All bugs were introduced by ourselves.
