@@ -9,22 +9,21 @@ To obtain a ticket for a specific service, A sends a ticket request to the Kerbe
 The request contains A’s and B’s names (along with some other fields).
 The kerberos server checks that both A and B are valid principals.
 
-Having verified the validity of the principals, it creates a packet containing A’s and B’s names, A’s network address (A`addr`), the current time (t`issue`), the lifetime of the ticket (`life`), and a secret session key (K`AB`).
-This packet is encrypted with B’s secret key (K`B`). The actual ticket (T`AB`) looks like this:
-```
-({A, B, A_addr_*, t*_issue_*, life, K*_AB_*}K*_B_*)
-```
+Having verified the validity of the principals, it creates a packet containing A’s and B’s names, A’s network address (A<sub>addr</sub>), the current time (t<sub>issue</sub>), the lifetime of the ticket (`life`), and a secret session key (K<sub>AB</sub>).
+This packet is encrypted with B’s secret key (K<sub>B</sub>). The actual ticket (T<sub>AB</sub>) looks like this:
 
-The reply to A consists of the ticket (T`AB`), B’s name, the current time, the lifetime of the ticket, and the session key, all encrypted in A’s secret key
-```
-({B, t*_issue_*, life, K*_AB_*, T*_AB_*}K*_A_*)
-```
+> ({A, B, A<sub>addr</sub>, t<sub>issue</sub>, life, K<sub>AB</sub>}K<sub>B</sub>)
+
+The reply to A consists of the ticket (T<sub>AB</sub>), B’s name, the current time, the lifetime of the ticket, and the session key, all encrypted in A’s secret key
+
+> ({B, t<sub>issue</sub>, life, K<sub>AB</sub>, T<sub>AB</sub>}K<sub>A</sub>)
+
 A decrypts the reply and retains it for later use.
 
 Before sending a message to B, A creates an authenticator consisting of A’s name, A’s address, the current time, and a “checksum” chosen by A, all encrypted with the secret session key
-```
-({A, A*_addr_*, t*_current_*, checksum}K*_AB_*)
-```
+
+> ({A, A<sub>addr</sub>, t<sub>current</sub>, checksum}K<sub>AB</sub>)  
+
 This is sent together with the ticket received from the Kerberos server to B.
 Upon reception, B decrypts the ticket using B’s secret key.
 Since the ticket contains the session key that the authenticator was encrypted with, B can now also decrypt the authenticator.
