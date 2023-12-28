@@ -57,8 +57,8 @@ This assumes, OpenLDAP 2.3 or later.
   		mkey_file = /path/to/mkey
   	}
   ```
-  `mkey_file' can be excluded if you feel that you trust your LDAP directory to have the raw keys inside it. v
-  The `hdb-ldap-structural-object` is not necessary if you do not need Samba comatibility.
+  `mkey_file` can be excluded if you feel that you trust your LDAP directory to have the raw keys inside it.
+  The `hdb-ldap-structural-object` is not necessary if you do not need Samba compatibility.
 * Once you have built Heimdal and started the LDAP server, run `kadmin` (as usual) to initialize the database.
   Note that the instructions for stashing a master key are as per any Heimdal installation.
   ```shell-session
@@ -83,11 +83,13 @@ This assumes, OpenLDAP 2.3 or later.
   	'objectclass=krb5KDCEntry'
   ```
 * Now consider adding indexes to the database to speed up the access, at least theses should be added to `slapd.conf`.
+  ```
   index  objectClass        eq
   index  cn                 eq,sub,pres
   index  uid                eq,sub,pres
   index  displayName        eq,sub,pres
   index  krb5PrincipalName  eq
+  ```
 
 ## `smbk5pwd` overlay
 
